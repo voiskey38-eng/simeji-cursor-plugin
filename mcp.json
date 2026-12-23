@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "simeji": {
+      "type": "http",
+      "url": "https://api-gke-online.simeji.me/connect/mcp"
+    }
+  }
+}
